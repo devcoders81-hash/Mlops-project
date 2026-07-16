@@ -1,0 +1,14 @@
+{
+    "best_model": "Ridge",
+    "best_cv_score_rmse": 1028034.8324544135,
+    "best_parameters": {
+        "model": "Ridge",
+        "model__alpha": 10
+    },
+    "test_metrics": {
+        "MAE": 985344.916470953,
+        "MSE": 1775726630764.566,
+        "RMSE": 1332563.9312110192,
+        "R2": 0.648688900496846
+    }
+}
